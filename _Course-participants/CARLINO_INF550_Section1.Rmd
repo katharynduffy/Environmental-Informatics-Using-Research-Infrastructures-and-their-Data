@@ -1,0 +1,12 @@
+---
+title: "Carlino_INF550_Section1"
+author: "Andy Carlino"
+date: "2026-01-19"
+output: pdf_document
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE)
+```
+
+Hello, my name is Andy Carlino, and I am a PhD student in Ecoinformatics, studying in Dr. Joe Mihaljevic's lab. My research is focused on wildlife disease ecology and developing statistical models to better describe host-pathogen interactions under rapidly changing climate conditions. I look forward to learning more about tools in ecoinformatics in this class! 
